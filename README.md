@@ -32,7 +32,7 @@ keeps working as usual. At 60 Hz the mod behaves exactly like the unmodified gam
 
 ## Installation
 
-Download the archive from the [Releases](../../releases) page (or Nexus Mods) and unpack it **into the game folder**,
+Download the archive from the [Releases](../../releases) page or from [Nexus Mods](https://www.nexusmods.com/needforspeedmostwanted2012/mods/135) and unpack it **into the game folder**,
 the one that contains `NFS13.exe` (Steam: right-click the game → Manage → Browse local files). After unpacking:
 
 ```
