@@ -1,0 +1,7 @@
+# build output, local tools and research data (game binaries and dumps are never published)
+/work/
+/tools/
+/build/
+/release/
+*.dmp
+__pycache__/
